@@ -236,3 +236,11 @@ labs/**/*.docx
 labs/**/*.pdf
 labs/**/img/
 labs/ПРИКЛАД*/
+
+# Lab 05 — у Git лише HTML свого варіанта та один комплект результатів
+!labs/lab05/data/
+labs/lab05/data/*
+!labs/lab05/data/variant_01/
+labs/lab05/results/*
+!labs/lab05/results/run_01/
+labs/lab05/*.zip
